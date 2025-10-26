@@ -1102,6 +1102,7 @@ h2 { font-size: 1.3rem; margin-bottom: 8px }
 
 .mem-card .abt-button {
   position: relative;
+  width: 100%;
   display: flex;
   font-weight: bold;
   align-items: center;
